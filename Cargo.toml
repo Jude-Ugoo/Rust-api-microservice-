@@ -1,0 +1,11 @@
+[workspace]
+members = [
+    "services/user-service",
+    "services/product-service",
+    "services/inventory-service",
+    "services/order-service",
+    "services/payment-service",
+    "services/search-service",
+    "libs/shared",
+    "libs/proto",
+]
