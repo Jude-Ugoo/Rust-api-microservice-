@@ -1,4 +1,4 @@
-use actix_web::{App, HttpServer, Responder, post, get};
+use actix_web::{App, HttpServer, Responder, get};
 
 #[get("/product")]
 async fn index() -> impl Responder {
